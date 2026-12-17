@@ -1,0 +1,15 @@
+{"timing": "base_derivatives_enter", "elapsed_s": 0.0009546159999445081}
+{"timing": "base_derivatives_exit", "elapsed_s": 0.0033871450000333425}
+{"timing": "base_second_derivatives_enter", "elapsed_s": 0.003419635999989623}
+{"timing": "base_second_derivatives_exit", "elapsed_s": 0.004938243999959013}
+{"timing": "base_laplacian_enter", "elapsed_s": 0.004957473999979811}
+{"timing": "base_laplacian_exit", "elapsed_s": 0.006051877000004424}
+{"timing": "base_gradients_enter", "elapsed_s": 0.006069103999948311}
+{"timing": "base_gradients_exit", "elapsed_s": 0.007544788000018343}
+{"timing": "base_interior_laplacian_enter", "elapsed_s": 0.007562707000033697}
+{"timing": "base_interior_laplacian_exit", "elapsed_s": 0.00787827700003163}
+{"timing": "base_splu_skipped_candidate", "elapsed_s": 0.00789118900001995}
+{"gmres_info": 0, "iterations": 39, "true_residual": 8.062060325981755e-12}
+{"gmres_info": 0, "iterations": 39, "true_residual": 8.0523224395313e-12}
+{"gmres_info": 0, "iterations": 39, "true_residual": 8.0523224395313e-12}
+{"gmres_info": 0, "iterations": 39, "true_residual": 8.0523224395313e-12}
