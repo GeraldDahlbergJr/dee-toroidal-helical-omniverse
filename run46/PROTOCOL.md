@@ -1,0 +1,6 @@
+# Run 46 fresh replication from 33cae5b
+Earlier reported outcomes are known. This prospective execution uses newly specified cases and gates. It cannot establish the original local protocol.
+
+Require Run 45 published replay including manifests, verify.py and byte comparison, and no prior file changes. Run n=8,16,32 for control, vector, radial, mixed and coupled. Vector prescribes all three Cartesian components +1e-6 inner and -1e-6 outer via linear lifting. Radial multiplies scalar radial faces by 1.01. Mixed combines both. Coupled combines vector with psi offsets +1e-6 inner and -1e-6 outer only.
+Require all solves, successful GMRES, finite positive psi, every prescribed value within 1e-12 and exact channel classification at Run 45 tolerance. Require maximum interior absolute component of independently stabilized physical momentum below 1e-8. Require frozen independent physical flux H interior max below 1e-8 without radial fault and above 1e-8 with it. Report scalar stabilization separately, never substitute it for registered H.
+Require control H and M2 weighted RMS orders >=1.5 for both boundary bands and every doubling. Other orders diagnostic. Compare mixed against radial RMS in both bands for H and M2 on every grid. Record all reductions without requiring any. Any required failure fails overall.
