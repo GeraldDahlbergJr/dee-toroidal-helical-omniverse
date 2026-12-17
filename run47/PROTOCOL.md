@@ -1,0 +1,11 @@
+# Run 47 prospective protocol
+Prior Run 46 results are known. Freeze this plan before any Run 47 numerical work. Preserve all older tracked files and verify Run 46 SHA256SUMS. No physical validity claim.
+
+## Derivation
+Let D be the unscaled periodic second difference. On mode k its eigenvalue is -4 sin²(πk/n). The five weights (1,-4,6,-4,1) arise from D², so for each angle take the inverse FFT of 16 sin⁴(πk/n) times FFT(ψ−1), divided pointwise AFTER inversion by 4 h² s² with h=2π/n and s=r or q respectively. Call the sum C. The scalar solver uses Lflux−C. Multiplication by −8ψ^−5 to obtain physical H therefore adds +8ψ^−5 C to frozen flux H. Constants vanish. Fixed smooth modes give O(h²). Test independently against direct five weights in extended precision and analytical constant and single-mode fields. Retain frozen physical flux and source audit. Use the same Fourier correction for momentum with factor −ψ^−10.
+
+## Required gates
+* Reaudit all 15 Run 46 fields plus all six Run 45 series at n=8,16,32,64 (including duplicate controls). Fresh solves at 8,16,32 for inner scalar +1e-6 and negative radial (−1%) with Run 46 vector faults. Require successful solver returns, GMRES info zero and fresh final checkpoint Hmax <1e-9 and change <1e-12.
+* Require finite fields, positive ψ and correct direct endpoint channel alarms (absolute error >1e-12). Require interior max |H corrected| <=1e-8 iff radial faces are nominal. Require corrected momentum max component <=1e-8. Combined alarm = direct OR corrected H, require no misses or false alarms for any main case.
+* Require max absolute disagreement <=1e-9 for scalar physical correction against extended precision and <=1e-9 for C on constant and cos(2θ)+sin(3φ) tests each grid. Any required failure fails the run.
+* Diagnostic only: compare omitted and reversed corrections, float32 quantization of fields with double audit, and outer ψ offsets +1e-14, +1e-12, +1e-10 on archived controls. Score deliberate changes even below tolerance. Compare matched ±1% radial with and without vector faults at 8–32 for corrected H and M RMS in both frozen bands, plus H before correction. Report counts, reductions, precision effects and resolution trends. No extrapolation to unseen faults.
