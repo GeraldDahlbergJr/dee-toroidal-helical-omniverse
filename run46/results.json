@@ -1,0 +1,1544 @@
+{
+  "numerical_failures": [
+    "control-8 H",
+    "vector-8 H",
+    "coupled-8 H",
+    "control-16 H",
+    "vector-16 H",
+    "coupled-16 H",
+    "control-32 H",
+    "vector-32 H",
+    "coupled-32 H"
+  ],
+  "counts": {
+    "TP": 60,
+    "TN": 60,
+    "FP": 0,
+    "FN": 0
+  },
+  "cancellation": [
+    {
+      "n": 8,
+      "metric": "inner_H",
+      "radial": 0.005035867021695186,
+      "mixed": 0.00503586703009211,
+      "reduction_pct": -1.6674237546254744e-07
+    },
+    {
+      "n": 8,
+      "metric": "inner_M2",
+      "radial": 0.00032600549950902267,
+      "mixed": 0.00032574748072008525,
+      "reduction_pct": 0.07914553261402224
+    },
+    {
+      "n": 8,
+      "metric": "outer_H",
+      "radial": 0.0010927428923275153,
+      "mixed": 0.0010927428884291248,
+      "reduction_pct": 3.567527717684982e-07
+    },
+    {
+      "n": 8,
+      "metric": "outer_M2",
+      "radial": 4.395316787999059e-05,
+      "mixed": 4.41029763854773e-05,
+      "reduction_pct": -0.34083665117323747
+    },
+    {
+      "n": 16,
+      "metric": "inner_H",
+      "radial": 0.005960991840835004,
+      "mixed": 0.0059609918462841145,
+      "reduction_pct": -9.141281065438989e-08
+    },
+    {
+      "n": 16,
+      "metric": "inner_M2",
+      "radial": 8.885160925421017e-05,
+      "mixed": 8.893444838396155e-05,
+      "reduction_pct": -0.0932331225587335
+    },
+    {
+      "n": 16,
+      "metric": "outer_H",
+      "radial": 0.001045780237727345,
+      "mixed": 0.0010457802383344907,
+      "reduction_pct": -5.805671499103937e-08
+    },
+    {
+      "n": 16,
+      "metric": "outer_M2",
+      "radial": 9.374562060666474e-06,
+      "mixed": 9.44940762685652e-06,
+      "reduction_pct": -0.798390001641569
+    },
+    {
+      "n": 32,
+      "metric": "inner_H",
+      "radial": 0.006509931146324998,
+      "mixed": 0.006509931149110608,
+      "reduction_pct": -4.2790149201721306e-08
+    },
+    {
+      "n": 32,
+      "metric": "inner_M2",
+      "radial": 2.267525772579562e-05,
+      "mixed": 2.270646142973249e-05,
+      "reduction_pct": -0.13761124267783753
+    },
+    {
+      "n": 32,
+      "metric": "outer_H",
+      "radial": 0.0010263568666676853,
+      "mixed": 0.0010263568687994924,
+      "reduction_pct": -2.0770622999322086e-07
+    },
+    {
+      "n": 32,
+      "metric": "outer_M2",
+      "radial": 2.1380395503179294e-06,
+      "mixed": 2.156810882504283e-06,
+      "reduction_pct": -0.8779693613975459
+    }
+  ],
+  "orders": [
+    {
+      "case": "control",
+      "n": 16,
+      "metric": "inner_H",
+      "order": 1.7408475852068372,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 16,
+      "metric": "inner_M2",
+      "order": 1.875425681646199,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 16,
+      "metric": "outer_H",
+      "order": 1.7456639030353636,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 16,
+      "metric": "outer_M2",
+      "order": 2.229142986207778,
+      "passed": true
+    },
+    {
+      "case": "radial",
+      "n": 16,
+      "metric": "inner_H",
+      "order": -0.24331221119654828,
+      "passed": false
+    },
+    {
+      "case": "radial",
+      "n": 16,
+      "metric": "inner_M2",
+      "order": 1.875426490753869,
+      "passed": true
+    },
+    {
+      "case": "radial",
+      "n": 16,
+      "metric": "outer_H",
+      "order": 0.06337428152021672,
+      "passed": false
+    },
+    {
+      "case": "radial",
+      "n": 16,
+      "metric": "outer_M2",
+      "order": 2.229143949239795,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 16,
+      "metric": "inner_H",
+      "order": 1.740847520269041,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 16,
+      "metric": "inner_M2",
+      "order": 1.8729389668067584,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 16,
+      "metric": "outer_H",
+      "order": 1.74566382804063,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 16,
+      "metric": "outer_M2",
+      "order": 2.222579295506307,
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "n": 16,
+      "metric": "inner_H",
+      "order": -0.24331221010977275,
+      "passed": false
+    },
+    {
+      "case": "mixed",
+      "n": 16,
+      "metric": "inner_M2",
+      "order": 1.872939766988145,
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "n": 16,
+      "metric": "outer_H",
+      "order": 0.06337427553578104,
+      "passed": false
+    },
+    {
+      "case": "mixed",
+      "n": 16,
+      "metric": "outer_M2",
+      "order": 2.222580226197925,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 16,
+      "metric": "inner_H",
+      "order": 1.741388514978094,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 16,
+      "metric": "inner_M2",
+      "order": 1.8729397680056812,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 16,
+      "metric": "outer_H",
+      "order": 1.745970549350877,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 16,
+      "metric": "outer_M2",
+      "order": 2.222578786952131,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 32,
+      "metric": "inner_H",
+      "order": 1.9298254627468134,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 32,
+      "metric": "inner_M2",
+      "order": 1.9702785937799752,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 32,
+      "metric": "outer_H",
+      "order": 1.9639893152822205,
+      "passed": true
+    },
+    {
+      "case": "control",
+      "n": 32,
+      "metric": "outer_M2",
+      "order": 2.132462281138297,
+      "passed": true
+    },
+    {
+      "case": "radial",
+      "n": 32,
+      "metric": "inner_H",
+      "order": -0.12708988589249462,
+      "passed": false
+    },
+    {
+      "case": "radial",
+      "n": 32,
+      "metric": "inner_M2",
+      "order": 1.9702789577152704,
+      "passed": true
+    },
+    {
+      "case": "radial",
+      "n": 32,
+      "metric": "outer_H",
+      "order": 0.02704726612897875,
+      "passed": false
+    },
+    {
+      "case": "radial",
+      "n": 32,
+      "metric": "outer_M2",
+      "order": 2.1324627546852524,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 32,
+      "metric": "inner_H",
+      "order": 1.929825450849912,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 32,
+      "metric": "inner_M2",
+      "order": 1.9696390947168894,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 32,
+      "metric": "outer_H",
+      "order": 1.9639892144520354,
+      "passed": true
+    },
+    {
+      "case": "vector",
+      "n": 32,
+      "metric": "outer_M2",
+      "order": 2.1313237391562434,
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "n": 32,
+      "metric": "inner_H",
+      "order": -0.1270898851910178,
+      "passed": false
+    },
+    {
+      "case": "mixed",
+      "n": 32,
+      "metric": "inner_M2",
+      "order": 1.9696394548947025,
+      "passed": true
+    },
+    {
+      "case": "mixed",
+      "n": 32,
+      "metric": "outer_H",
+      "order": 0.027047263969992737,
+      "passed": false
+    },
+    {
+      "case": "mixed",
+      "n": 32,
+      "metric": "outer_M2",
+      "order": 2.131324210197457,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 32,
+      "metric": "inner_H",
+      "order": 1.929991141021613,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 32,
+      "metric": "inner_M2",
+      "order": 1.969639408673169,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 32,
+      "metric": "outer_H",
+      "order": 1.9640894755610065,
+      "passed": true
+    },
+    {
+      "case": "coupled",
+      "n": 32,
+      "metric": "outer_M2",
+      "order": 2.1313235495240916,
+      "passed": true
+    }
+  ],
+  "fields": {
+    "control-8": {
+      "H": 0.0009273467939280855,
+      "H_stabilized": 5.199082445486204e-10,
+      "M_stabilized": 8.333559536888302e-13,
+      "rms": {
+        "inner_H": 0.00035873651178567896,
+        "inner_M2": 0.0003260038040058034,
+        "outer_H": 0.00016876141261274255,
+        "outer_M2": 4.395317471746345e-05
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "radial-8": {
+      "H": 0.006978821221663489,
+      "H_stabilized": 0.006399520011055422,
+      "M_stabilized": 8.348570587016907e-13,
+      "rms": {
+        "inner_H": 0.005035867021695186,
+        "inner_M2": 0.00032600549950902267,
+        "outer_H": 0.0010927428923275153,
+        "outer_M2": 4.395316787999059e-05
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "vector-8": {
+      "H": 0.0009273467732142104,
+      "H_stabilized": 5.276002253357462e-10,
+      "M_stabilized": 7.554799613587043e-13,
+      "rms": {
+        "inner_H": 0.0003587365028142996,
+        "inner_M2": 0.000325745793661497,
+        "outer_H": 0.00016876138757283008,
+        "outer_M2": 4.410298374981911e-05
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "mixed-8": {
+      "H": 0.006978821775194377,
+      "H_stabilized": 0.006399520401044441,
+      "M_stabilized": 8.068841547605871e-13,
+      "rms": {
+        "inner_H": 0.00503586703009211,
+        "inner_M2": 0.00032574748072008525,
+        "outer_H": 0.0010927428884291248,
+        "outer_M2": 4.41029763854773e-05
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "coupled-8": {
+      "H": 0.0009317293354744738,
+      "H_stabilized": 5.255853944338001e-10,
+      "M_stabilized": 7.55482455023701e-13,
+      "rms": {
+        "inner_H": 0.00036174223496154005,
+        "inner_M2": 0.00032574472915084034,
+        "outer_H": 0.0001691956330822024,
+        "outer_M2": 4.410321935447519e-05
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 9.999999999177334e-07,
+          "rms": 9.999999999177334e-07,
+          "signed_mean": 9.999999999177334e-07,
+          "count": 64,
+          "alarm": true,
+          "target_error": 8.226659269441623e-17
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 1.0000000000287557e-06,
+          "rms": 1.0000000000287557e-06,
+          "signed_mean": -1.0000000000287557e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 2.875570976809943e-17
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1e-06,
+          "count": 64,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "control-16": {
+      "H": 0.0003211799737370402,
+      "H_stabilized": 2.309612994833097e-11,
+      "M_stabilized": 1.539110344435466e-12,
+      "rms": {
+        "inner_H": 0.00010733175728478372,
+        "inner_M2": 8.885119698145992e-05,
+        "outer_H": 5.032409283178363e-05,
+        "outer_M2": 9.374569776736699e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "radial-16": {
+      "H": 0.00918955267978061,
+      "H_stabilized": 0.009076337744435269,
+      "M_stabilized": 1.176848528838207e-12,
+      "rms": {
+        "inner_H": 0.005960991840835004,
+        "inner_M2": 8.885160925421017e-05,
+        "outer_H": 0.001045780237727345,
+        "outer_M2": 9.374562060666474e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "vector-16": {
+      "H": 0.00032117997246178254,
+      "H_stabilized": 2.431709645927746e-11,
+      "M_stabilized": 1.6066368049837425e-12,
+      "rms": {
+        "inner_H": 0.00010733175943176025,
+        "inner_M2": 8.893403711574133e-05,
+        "outer_H": 5.032408798093108e-05,
+        "outer_M2": 9.449415300599454e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "mixed-16": {
+      "H": 0.009189553406169115,
+      "H_stabilized": 0.009076338414463564,
+      "M_stabilized": 1.0508434485127999e-13,
+      "rms": {
+        "inner_H": 0.0059609918462841145,
+        "inner_M2": 8.893444838396155e-05,
+        "outer_H": 0.0010457802383344907,
+        "outer_M2": 9.44940762685652e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "coupled-16": {
+      "H": 0.0003226024529833227,
+      "H_stabilized": 2.4019511945009512e-11,
+      "M_stabilized": 1.6066523497323905e-12,
+      "rms": {
+        "inner_H": 0.00010819047819638538,
+        "inner_M2": 8.893369709733607e-05,
+        "outer_H": 5.044285311398284e-05,
+        "outer_M2": 9.4494691117369e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 9.999999999177334e-07,
+          "rms": 9.999999999177334e-07,
+          "signed_mean": 9.999999999177334e-07,
+          "count": 256,
+          "alarm": true,
+          "target_error": 8.226659269441623e-17
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 1.0000000000287557e-06,
+          "rms": 1.0000000000287557e-06,
+          "signed_mean": -1.0000000000287557e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 2.875570976809943e-17
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 256,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "control-32": {
+      "H": 9.040073761390488e-05,
+      "H_stabilized": 9.330404104771015e-11,
+      "M_stabilized": 1.0340694155597572e-12,
+      "rms": {
+        "inner_H": 2.8170391924114293e-05,
+        "inner_M2": 2.267515823232337e-05,
+        "outer_H": 1.2899006444968743e-05,
+        "outer_M2": 2.1380420118941785e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "radial-32": {
+      "H": 0.011149643732576875,
+      "H_stabilized": 0.011132574374666835,
+      "M_stabilized": 9.472064157294827e-13,
+      "rms": {
+        "inner_H": 0.006509931146324998,
+        "inner_M2": 2.267525772579562e-05,
+        "outer_H": 0.0010263568666676853,
+        "outer_M2": 2.1380395503179294e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        }
+      }
+    },
+    "vector-32": {
+      "H": 9.040083955874634e-05,
+      "H_stabilized": 1.1819762081083016e-10,
+      "M_stabilized": 2.767901206823979e-12,
+      "rms": {
+        "inner_H": 2.8170392719913345e-05,
+        "inner_M2": 2.2706362094818446e-05,
+        "outer_H": 1.2899006103118034e-05,
+        "outer_M2": 2.1568133382241403e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "mixed-32": {
+      "H": 0.011149644729493424,
+      "H_stabilized": 0.011132575349744779,
+      "M_stabilized": 2.6741897783261464e-12,
+      "rms": {
+        "inner_H": 0.006509931149110608,
+        "inner_M2": 2.270646142973249e-05,
+        "outer_H": 0.0010263568687994924,
+        "outer_M2": 2.156810882504283e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 0.0,
+          "rms": 0.0,
+          "signed_mean": 0.0,
+          "count": 0,
+          "alarm": false,
+          "target_error": 0.0
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    },
+    "coupled-32": {
+      "H": 9.079072765105778e-05,
+      "H_stabilized": 1.1061409639062506e-10,
+      "M_stabilized": 2.7679276147701755e-12,
+      "rms": {
+        "inner_H": 2.839251183881426e-05,
+        "inner_M2": 2.27062703410838e-05,
+        "outer_H": 1.292854932080841e-05,
+        "outer_M2": 2.156825904026463e-06
+      },
+      "channels": {
+        "inner.psi": {
+          "maximum": 9.999999999177334e-07,
+          "rms": 9.999999999177334e-07,
+          "signed_mean": 9.999999999177334e-07,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 8.226659269441623e-17
+        },
+        "inner.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "inner.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": 1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.psi": {
+          "maximum": 1.0000000000287557e-06,
+          "rms": 1.0000000000287557e-06,
+          "signed_mean": -1.0000000000287557e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 2.875570976809943e-17
+        },
+        "outer.Wx": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wy": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        },
+        "outer.Wz": {
+          "maximum": 1e-06,
+          "rms": 1e-06,
+          "signed_mean": -1.0000000000000002e-06,
+          "count": 1024,
+          "alarm": true,
+          "target_error": 0.0
+        }
+      }
+    }
+  }
+}

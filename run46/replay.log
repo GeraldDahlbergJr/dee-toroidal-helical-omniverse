@@ -1,0 +1,23 @@
++ set -e
++ sha256sum --quiet -c run45/results.sha256
++ python run45/test_boundary.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
++ unzip -q run45/results/solves.zip -d /tmp/new45
++ export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
++ OPENBLAS_NUM_THREADS=1
++ MKL_NUM_THREADS=1
++ OMP_NUM_THREADS=1
++ python run45/measure.py /tmp/new45 /tmp/new45/data.json
+measured 8
+measured 16
+measured 32
+measured 64
++ python run45/score.py /tmp/new45/data.json
+{"errors": [], "counts": {"fresh": {"channel": {"TP": 264, "TN": 1496, "FP": 0, "FN": 0}, "boundary": {"TP": 50, "TN": 5, "FP": 0, "FN": 0}, "gate_any": {"TP": 40, "TN": 1, "FP": 0, "FN": 14}, "gate_radial": {"TP": 13, "TN": 15, "FP": 27, "FN": 0}, "combined": {"TP": 54, "TN": 1, "FP": 0, "FN": 0}}, "all": {"channel": {"TP": 272, "TN": 2064, "FP": 0, "FN": 64}, "boundary": {"TP": 52, "TN": 7, "FP": 0, "FN": 16}, "gate_any": {"TP": 41, "TN": 2, "FP": 0, "FN": 32}, "gate_radial": {"TP": 14, "TN": 34, "FP": 27, "FN": 0}, "combined": {"TP": 57, "TN": 2, "FP": 0, "FN": 16}}, "subthreshold": {"channel": {"TP": 0, "TN": 448, "FP": 0, "FN": 64}, "boundary": {"TP": 0, "TN": 0, "FP": 0, "FN": 16}, "gate_any": {"TP": 0, "TN": 0, "FP": 0, "FN": 16}, "gate_radial": {"TP": 0, "TN": 16, "FP": 0, "FN": 0}, "combined": {"TP": 0, "TN": 0, "FP": 0, "FN": 16}}, "archive": {"channel": {"TP": 8, "TN": 120, "FP": 0, "FN": 0}, "boundary": {"TP": 2, "TN": 2, "FP": 0, "FN": 0}, "gate_any": {"TP": 1, "TN": 1, "FP": 0, "FN": 2}, "gate_radial": {"TP": 1, "TN": 3, "FP": 0, "FN": 0}, "combined": {"TP": 3, "TN": 1, "FP": 0, "FN": 0}}}, "registered_scope_pass": true, "unrestricted_pass": false}
++ python run45/verify.py /tmp/new45 /tmp/new45/data.json
+Verified archives, solver sources, checkpoints, injections and orders
++ cmp run45/results/data.json /tmp/new45/data.json

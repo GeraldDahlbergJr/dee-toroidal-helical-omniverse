@@ -1,0 +1,21 @@
++ sha256sum --quiet -c run45/run43.sha256 -c run45/run44.sha256 -c run45/results.sha256
++ git diff --exit-code 33cae5b -- . ':(exclude)run46'
++ cmp run45/results/data.json /tmp/new45/data.json
++ python run45/verify.py /tmp/new45 /tmp/new45/data.json
+Verified archives, solver sources, checkpoints, injections and orders
++ python -
+run46/fields/control-8 verified
+run46/fields/radial-8 verified
+run46/fields/mixed-8 verified
+run46/fields/vector-8 verified
+run46/fields/coupled-8 verified
+run46/fields/control-16 verified
+run46/fields/radial-16 verified
+run46/fields/mixed-16 verified
+run46/fields/vector-16 verified
+run46/fields/coupled-16 verified
+run46/fields/control-32 verified
+run46/fields/radial-32 verified
+run46/fields/mixed-32 verified
+run46/fields/vector-32 verified
+run46/fields/coupled-32 verified
